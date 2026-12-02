@@ -1,0 +1,101 @@
+﻿file;dataset;n_iter;batch_size;mode;G_layers;G_units;D_layers;D_units;D_n_iter;moments_penality;embedding_penality;lr;weight_decay;G_dropout;D_dropout;tempo;mode collapse;
+1;2000;5000;256;GRU;2;100;2;100;2;100;100;2,00E-04;1,00E-03;0.1;0.1;NA;si;
+2;2000;5000;256;Transformer;2;100;2;100;2;100;100;2,00E-04;1,00E-03;0.1;0.1;20:19;no;
+3;2000;8000;256;GRU;2;100;2;100;2;100;100;1,00E-04;1,00E-03;0.2;0.2; 26:26;si;
+4;18000;7000;512;GRU;3;128;3;128;3;10;20;2,00E-04;1,00E-03;0.2;0.2;04:12:11;si;
+5;18000;3000;128;GRU;3;128;3;128;1;0;0;5,00E-04;0,00E+00;0.3;0.3;03:02:17;si;
+6;18000;16000;128;GRU;2;100;2;100;1;0;0;5,00E-04;0,00E+00;0.2;.2;10:38:13;;
+7;2000;5000;156;GRU;2;128;2;128;1;60;15;1,00E-04;1,00E-04;0.1;0.1;00:19:48;si;
+8;2000;8000;156;Transformer;2;64;2;64;1;15;10;1,00E-04;1,00E-03;0.1;0.1;NaN detected;;
+9;2000;5000;256;GRU;2;128;2;128;1;15;10;1,00E-04;1,00E-03;0.1;0.1;00:18:41;;
+10;2000;6000;256;GRU;2;128;2;128;1;15;10;1,00E-04;1,00E-03;0.1;0.1;00:18:41;;
+11;2000;7000;256;GRU;3;128;3;128;2;20;15;5,00E-05;1,00E-03;0.1;0.1;00:37:14;si;
+12;2000;7000;128;GRU;2;64;2;64;1;20;15;5,00E-05;1,00E-03;0.1;0.1;00:39:43;;
+15;2000;2500;32;gru;1;24;1;24;1;2;5;5,00E-04;1,00E-04;0.2;0.2;;no;
+16;2000;2500;8;GRU;1;24;1;8;1;0.2;1;1,00E-04;1,00E-04;0.25;0.4;02:47:13;;
+17;18000;6000;64;GRU;2;48;2;32;1;1.0;3.0;8,00E-05;1,00E-04;0.15;0.2;;;
+18;2000;3000;32;gru;1;24;1;24;1;2;5;5,00E-04;1,00E-04;0.2;0.2;;no, ma event=1 sempre;tso_days e time_survival interi
+19;2000;3000;32;gru;1;24;1;24;1;2;5;5,00E-04;1,00E-04;0.2;0.2;00:49:17;no, max 3 visite per paziente, event =1;tso_days come rateo e T=1
+20;2000;3000;32;gru;1;24;1;24;1;2;5;5,00E-04;1,00E-04;0.2;0.2;00:53:24;no, event=1 e poche visite;tso_days e time_survival normalizzati utilizzando il max day
+21;2000;2500;16;Transformer;1;24;1;16;1;0.2;1;5,00E-05;1,00E-04;0.3;0.35;01:46:28;no, comunque un disastro;utilizzo transformer e aggiungo rumore su tutte le variabili (per paziente)
+22;2000;5000;256;Transformer;2;100;2;100;2;100;100;2,00E-04;1,00E-03;0.1;0.1;20:19;si;
+23;2000;3500;64;Transformer;2;32;2;32;1;5;10;1,00E-04;1,00E-03;0.2;0.2;NaN detected;;
+24;2000;4000;128;Transformer;2;32;2;32;1;5;10;5,00E-05;1,00E-03;0.2;0.2;NaN detected;;
+25;2000;3500;64;GRU;2;64;2;64;2;10;10;2,00E-04;1,00E-04;0.1;0.1;;si;
+26;2000;3500;64;GRU;2;64;1;32;1;0.5;1;1,00E-03;1,00E-04;0.1;0.3;;si;
+28;2000;2000;32;GRU;1;32;1;16;1;0.5;0.5;1,00E-03;1,00E-04;0.1;0.1;;no, mitos a 0 e event = 1;ritorno a normalizzare diversamente tso_days e survival_times
+29;2000;2000;32;GRU;1;32;1;16;1;0.5;0.5;1,00E-03;1,00E-04;0.1;0.1;;;Event survial come variabile statica, correzione mitos in post-processing
+30;18000;3000;256;GRU;2;64;2;32;1;1;1;5,00E-04;1,00E-04;0.1;0.1;01:02:43;no, event diverso da 1, mitos a 0;
+31;18000;3000;256;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;01:04:32;no, due mitos, niv e peg ancora a 0;se ancora mitos a zero posso provare a reintrodurre rumore
+32;18000;3000;128;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;;no, event diverso da 1, mitos a 0;provo a fare lo stesso, aggiungendo rumore. Per tso e time survival usato tempo max globale
+33;18000;3000;128;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;;no, event diverso da 1, mitos a 0;
+34;18000;3000;256;GRU;2;64;2;32;1;15;5;5,00E-04;1,00E-04;0.1;0.2;01:02:31;no, quasi tutto bene, solo max 2 visite per paziente;rimesso due tempi max diversi per tso e time_survival. Mitos ancora percentile, potrei usare nlargest
+35;18000;3000;128;GRU;2;64;2;32;1;10;3;1,00E-03;1,00E-04;0.1;0.2;02:01:39;no, ancora 2 visite per paziente, provo a riutilizzare max unico;copio parametri 32, provo ad abbassare i penalty.
+36;18000;3000;256;GRU;2;64;2;32;1;15;5;5,00E-04;1,00E-04;0.1;0.2;01:02:50;no, ancora 2 visite per paziente;provo ad abbassare il batch size
+37;18000;3000;64;GRU;2;64;2;32;1;15;5;1,00E-03;1,00E-04;0.1;0.2;;;
+38;18000;3000;128;GRU;2;64;2;32;1;10;3;5,00E-04;1,00E-04;0.1;0.2;;no, ancora 2 visite per paziente;aggiungo rumore sulle mutazioni.
+39;18000;2500;128;GRU;2;64;2;32;1;8;2;5,00E-04;1,00E-04;0.1;0.1;;parziale, ancora max 2 visite per paziente;
+40;18000;3000;128;GRU;2;64;2;32;1;8;3;1,00E-03;1,00E-04;0.1;0.2;02:04:32;parziale, max 3 visite.;provo ad utilizzare sclae diverse per tso e time_survival. Aggiungo funzione per gestire le visite.
+41;18000;3000;128;GRU;2;64;2;32;1;5;3;1,00E-03;1,00E-04;0.1;0.2;;no, max 3 visite per paziente, event =1;tolgo event dalle variabili statiche
+42;18000;3000;128;GRU;2;64;2;32;1;8;3;5,00E-04;1,00E-04;0.1;0.2;;;rimetto event nelle variabili statiche
+43;18000;3000;256;GRU;2;64;2;32;1;3;1;1,00E-03;1,00E-04;0.1;0.2;;;tolto clipping_value. Claude mi consiglia di mettere tutte le variabili continue. Tempi T posso passarli come interi. Oppure in scala logaritmica
+44;18000;4000;64;GRU;2;64;1;32;1;10;3;1,00E-03;1,00E-04;0.1;0.2;04:56:11;;passo T come interi
+45;15000;3000;128;GRU;2;64;2;32;1;5;2;5,00E-04;1,00E-04;0.1;0.2;;;ritorno ad usare T scalato. Modifico il dataset togliendo gli outlier da 10 a 90. Potrei anche togliere definitivamente i pazienti con più di 12 visite.
+46;15000;4000;128;GRU;2;64;2;32;1;15;5;1,00E-04;1,00E-04;0.1;0.2;02:33:44;no, nel non-denorm tornano più vissite per paziente, si perdono in quello finale;Riprovo ad utilizzare stesso T per scalare TSO e time_survival
+47;15000;4000;128;GRU;2;64;2;32;1;8;2;4,00E-05;1,00E-04;0.1;0.2;02:27:12;no, ancora tempi sballati, max 2 visite.;provo a ripassare tso come rateo
+48;15000;3500;128;GRU;2;64;2;32;1;10;4;1,00E-03;1,00E-04;0.1;0.2;02:18:50;max 3 visite, evoluzione del delta dalla prima visita molto buono;tengo tso in rateo, provo a cambiare solo i parametri
+49;15000;3500;64;GRU;2;64;1;32;1;10;4;1,00E-03;1,00E-04;0.1;0.2;04:21:19;parziale, non ci siamo;passo a dataset ancora più ridotto
+50;10000;2000;256;GRU;2;64;1;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;;;
+51;10000;3000;128;GRU;2;64;2;32;1;6;2;5,00E-04;1,00E-04;0.1;0.2;01:39:43;max 3 visite, mitos, niv e peg a zero, resto va bene;
+52;10000;3000;128;GRU;2;128;1;64;1;2;1;1,00E-03;1,00E-04;0.1;0.2;;si;
+53;10000;3500;128;GRU;2;64;1;32;1;1;1;1,00E-03;1,00E-04;0.1;0.2;01:50:43;no, max 2 visite per paziente, mitos ancora a zero;provo e reintrodurre il clipping value
+54;10000;3500;128;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;02:02:44;no, mitos a zero, max 2 visite;
+55;10000;4000;128;GRU;2;128;2;64;1;5;2;1,00E-03;1,00E-04;0.1;0.2;02:23;si;
+56;10000;3200;128;GRU;2;64;2;16;1;10;3;1,00E-03;1,00E-04;0.1;0.2;01:46:32;errore nell'addestramento;
+57;10000;3500;64;GRU;2;64;2;32;1;15;5;1,00E-03;1,00E-04;0.1;0.2;;una visita per paziente, mitos a 0;provo a normalizzare diversamente tso e time_survival
+58;10000;3500;128;GRU;2;64;1;32;1;10;3;1,00E-03;1,00E-04;0.1;0.2;errpre;;tolgo event dalle variabili statiche e la uso solo come nativa del loader di sopravvivenza
+59 pc;10000;;;;;;;;;;;;;;;;una visita per paziente;in questo uso TimeSeriesLoader passando time_survival ed event come variabili statiche. TSO e time_survival sono normalizzate per lo stesso valore
+60;10000;3500;128;GRU;2;64;2;32;1;10;3;1,00E-03;1,00E-04;0.1;0.2;01:54:26;una visita per paziente.;
+61;10000;2500;128;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;01:27:52;più di una visita per paziente, comunque non ci siamo;
+62;10000;3000;128;GRU;2;64;2;32;1;0.5;5;1,00E-03;1,00E-04;0.2;0.2;01:43:47;max 2 visite paziente, mitos a 0;
+63 fflows;10000;3000;128;;;;;;;;;1,00E-03;1,00E-04;;;00:37:18;poche visite, dati buoni;
+64 fflows;10000;2500;128;;;;;;;;;5,00E-04;1,00E-04;;;00:30:17;;
+65;10000;3000;128;GRU;2;128;2;32;1;0.5;3;5,00E-04;1,00E-04;0.2;0.2;01:49:02;3 visite per paziente, mitos a 0;
+66 fflows;10000;4000;128;;;;;;;;;1,00E-03;1,00E-04;;;00:42:13;max 3 visite per paziente, il resto ci sta;
+67;10000;4000;128;GRU;2;128;2;32;1;0.5;3;5,00E-04;1,00E-04;0.2;0.2;02:25:51;;
+68;10000;3700;256;GRU;2;128;2;32;1;0.5;3;5,00E-04;1,00E-04;0.2;0.2;;;
+69 fflows;10000;3500;256;;;;;;;;;5,00E-04;1,00E-04;;;;;
+70 fflows;10000;2000;64;;;;;;;;;5,00E-04;1,00E-04;;;00:27:26;;
+71;18000;3000;256;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;01:04:51;una riga per paziente;provo a riutilizzare gli stessi parametri del 31, event solo come output survival, tempi normalizzati diversamente.
+72 fflows;10000;2500;512;;;;;;;;;5,00E-04;1,00E-04;;;00:27:26;;
+73 fflows;10000;5000;256;;;;;;;;;5,00E-04;1,00E-03;;;00:46:45;;
+74;18000;3000;256;GRU;2;64;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;;riprovo come prima, se non va ancora rimetto event anche come variabile statica
+75 fflows;10000;3500;128;;;;;;;;;5,00E-05;1,00E-04;;;01:01:25;;
+76;18000;3000;128;GRU;2;64;2;32;1;0.5;1;1,00E-04;1,00E-05;0.1;0.2;;;
+77;10000;1500;128;GRU;2;64;;;;;;5,00E-04;;;;;ritornano tante visite, event = 1, mitos a 0, tso non in ordine e tutti superiori a time_survival;utilizzo codice pulito, no pre/post-processing. 
+78;18000;3000;128;GRU;2;64;;;;;;1,00E-03;;;;;;
+79;18000;3000;512;GRU;2;64;;;;;;1,00E-03;;;;;;
+80;18000;3000;256;GRU;2;64;2;32;1;5;2;1,00E-03;1,00E-04;0.1;0.2;;;
+81;18000;3000;256;GRU;2;64;2;32;1;0.5;1;5,00E-04;1,00E-04;0.1;0.2;;non così male per il tempo, mitos a zero;
+82;18000;3500;256;GRU;2;64;2;32;1;0.5;1;5,00E-04;1,00E-04;0.2;0.2;;;
+83;18000;3200;256;GRU;2;64;2;32;1;0.5;1;5,00E-04;1,00E-04;0.2;0.2;;;reintrodotto rumore sulle temporali
+84;18000;2700;128;GRU;2;64;2;32;1;2;2;5,00E-04;1,00E-04;0.1;0.2;;;
+85;18000;2700;256;GRU;2;64;2;32;1;0.5;1;5,00E-04;1,00E-04;0.1;0.2;;;
+86;18000;6000;512;GRU;2;128;2;32;1;2;2;5,00E-04;1,00E-04;0.1;0.2;01:57:32;;
+87;18000;8000;256;GRU;2;64;2;32;1;1;1;5,00E-04;1,00E-03;0.1;0.2;02:38:12;;
+88;18000;1500;128;GRU;2;64;1;32;1;1;1;5,00E-04;1,00E-03;0.1;0.2;;;
+89;18000;1500;128;GRU;2;64;1;32;1;2;2;5,00E-04;1,00E-04;0.1;0.2;00:57:31;;
+90;18000;1800;128;GRU;2;64;1;32;1;1;1.5;1,00E-04;1,00E-04;0.1;0.2;;;
+91;18000;1500;256;GRU;2;64;1;32;1;1.5;1.5;1,00E-03;1,00E-04;0.1;0.2;00:50:43;;
+92;18000;1500;128;GRU;2;64;1;32;1;10;1;1,00E-03;1,00E-04;0.1;0.2;;;
+93;18000;3000;128;GRU;2;64;2;32;1;8;3;5,00E-04;1,00E-04;0.1;0.2;;stessi parametri del 42, senza soglia per ricostruzione mitos;mitos, niv e peg tutti a 1. era dunque necessario usare la soglia
+94 fflows;18000;1500;128;;;;;;;;;1,00E-04;1,00E-04;;;00:24.30;;
+95 fflows;18000;2500;512;;;;;;;;;5,00E-04;1,00E-04;;;;;
+96;18000;4500;256;GRU;2;128;2;32;1;5;5;5,00E-04;1,00E-04;0.1;0.2;;;
+97 fflows;10000;2500;256;;;;;;;;;5,00E-04;1,00E-04;;;;;
+98;18000;2500;256;GRU;2;128;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;seed 42;
+99;18000;2500;256;GRU;2;128;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;seed 22;
+100;18000;2500;256;GRU;2;128;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;seed 2;
+101;18000;2500;256;GRU;2;64;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;seed 22;
+102;18000;2500;256;GRU;2;64;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;seed 42;
+103;18000;2500;256;GRU;2;64;2;32;1;0.5;2;1,00E-03;1,00E-04;0.1;0.2;;seed 92;
